@@ -1,0 +1,4 @@
+project_id = "lspziennrrolrclfqzop"
+
+[functions.analyze-emotion]
+verify_jwt = true
